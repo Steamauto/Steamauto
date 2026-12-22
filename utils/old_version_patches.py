@@ -19,6 +19,9 @@ def patch():
     need_to_delete = [
         f"{PLUGIN_FOLDER}/UUAutoSell.py",
         f"{PLUGIN_FOLDER}/UUAutoLease.py",
+        f"{PLUGIN_FOLDER}/BuffAutoComment.py",
+        f"{PLUGIN_FOLDER}/BuffAutoOnSale.py",
+        f"{PLUGIN_FOLDER}/BuffProfitReport.py",
     ]
     for path in need_to_delete:
         if os.path.exists(path):
